@@ -8,7 +8,7 @@
 <p>  password : ''</p>
 <p>});</p>
 <h3>3. Apply the connection</h3>
-<p>connection.connect(error){</p>
+<p>connection.connect(function(error){</p>
 <p> if (error) {</p>
 <p>   console.error('error connecting' + error.stack);</p>
 <p>   return;</p>
