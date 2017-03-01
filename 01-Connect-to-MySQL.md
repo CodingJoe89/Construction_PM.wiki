@@ -1,8 +1,19 @@
 <h1>Establish a connection</h1>
-
+<h3>1. Require MySQL</h3>
 <p>var mysql = require('mysql');</p>
+<h3>2. Create a connection</h3>
 <p>var connection = mysql.createConnection({</p>
-<p>  host     : 'example.org',</p>
-<p>  user     : 'bob',</p>
-<p>  password : 'secret'</p>
+<p>  host     : 'localhost',</p>
+<p>  user     : 'root',</p>
+<p>  password : ''</p>
 <p>});</p>
+<h3>3. Apply the connection</h3>
+<p>connection.connect(error){</p>
+<p> if (error) {</p>
+<p>   console.error('error connecting' + error.stack);</p>
+<p>   return;</p>
+<p>}</p>
+<p> console.log('connected as id' + connection.threadId);</p>
+<p>});</p>
+
+
