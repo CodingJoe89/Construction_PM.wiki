@@ -1,9 +1,8 @@
 <h1>Establish a connection</h1>
 
-<p style='background':'blue;'>
-var mysql      = require('mysql');
-var connection = mysql.createConnection({
-  host     : 'example.org',
-  user     : 'bob',
-  password : 'secret'
-});</p>
+<p>var mysql = require('mysql');</p>
+<p>var connection = mysql.createConnection({</p>
+<p>  host     : 'example.org',</p>
+<p>  user     : 'bob',</p>
+<p>  password : 'secret'</p>
+<p>});</p>
