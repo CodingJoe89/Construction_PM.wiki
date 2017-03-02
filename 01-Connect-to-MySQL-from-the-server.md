@@ -5,6 +5,7 @@
 <p>var connection = mysql.createConnection({</p>
 <p>  host     : 'localhost',</p>
 <p>  user     : 'root',</p>
+port : '8000',
 <p>  password : ''</p>
 <p>});</p>
 <h3>3. Apply the connection</h3>
